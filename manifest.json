@@ -1779,6 +1779,16 @@
         "/6.13.5.zip"
       ],
       "full_download": "https://cdn.update.rwfc.net/RetroRewind/zip/6.13.5-full.zip"
+    },
+    {
+      "version": "6.14.0",
+      "zips": [
+        "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.0.zip"
+      ],
+      "deletes": [
+        "/6.14.0.zip"
+      ],
+      "full_download": "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.0-full.zip"
     }
   ]
 }
