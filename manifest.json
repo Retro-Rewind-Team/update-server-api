@@ -1791,14 +1791,14 @@
       "full_download": "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.0-full.zip"
     },
     {
-      "version": "6.14.2",
+      "version": "6.14.3",
       "zips": [
-        "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.2.zip"
+        "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.3.zip"
       ],
       "deletes": [
-        "/6.14.2.zip"
+        "/6.14.3.zip"
       ],
-      "full_download": "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.2-full.zip"
+      "full_download": "https://cdn.update.rwfc.net/RetroRewind/zip/6.14.3-full.zip"
     }
   ]
 }
